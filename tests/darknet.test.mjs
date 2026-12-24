@@ -1223,6 +1223,16 @@ test("the market accepts only a local active GM decision with transfers enabled"
 });
 
 const webCommand = (data) => dispatchAction("nightnet", data);
+test("clothing is sold only on the city map, including previously queued orders", async () => {
+  const f = fixture();
+  const order = await f.send();
+  f.doc.type = "clothing";
+  await assert.rejects(() => f.run(order), /на карте Найт-Сити/);
+  assert.equal(f.actors[0].system.wealth.value, 300);
+  assert.equal(f.actors[0].items.length, 0);
+  assert.equal(f.market().lots[0].stock, 1);
+});
+
 function shopDraft(f) {
   return {
     rev: 0,
