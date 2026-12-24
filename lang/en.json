@@ -1,0 +1,329 @@
+{
+  "CPR_AGENT": {
+    "photos": {
+      "title": "Agent photos",
+      "profile": "Profile photo",
+      "call": "Call photo",
+      "select": "Choose",
+      "link": "Use profile photo",
+      "reset": "Use sheet portrait",
+      "fromProfile": "Linked to profile",
+      "separate": "Custom photo",
+      "fromSheet": "Sheet portrait",
+      "path": "Foundry image path or URL",
+      "browse": "Browse files",
+      "save": "Save",
+      "cancel": "Cancel",
+      "preview": "How you appear on calls",
+      "invalid": "Cannot load this photo. Check the path and file access.",
+      "failed": "Could not save this photo. Check your actor permissions.",
+      "phone": "Open phone",
+      "close": "Close",
+      "profilePage": "CitiNet profile",
+      "contacts": "Contacts",
+      "feed": "Feed",
+      "signIn": "Active profile",
+      "photoTip": "Choose a picture or paste its URL. Other players will see the photo.",
+      "image": "Image",
+      "change": "Change",
+      "manage": "Manage photos",
+      "noFiles": "Enter an image path or URL.",
+      "agent": "Agent"
+    },
+    "common": {
+      "mirrorFoundry": "Send to Foundry tabletop chat"
+    },
+    "controls": {
+      "openAgent": "Agent",
+      "topBarTooltip": "Toggle Agent OS / CitiNet (Shift + P)",
+      "sceneTool": "Agent OS · CitiNet"
+    },
+    "keybinding": {
+      "toggleName": "Toggle Agent OS Phone",
+      "toggleHint": "Opens or collapses the compact vertical Agent smartphone docked at the screen edge."
+    },
+    "settings": {
+      "allowPlayerGroups": {
+        "name": "Players can create group chats",
+        "hint": "Allows players to create shared chat channels with NPCs and other characters."
+      },
+      "allowPlayerPosts": {
+        "name": "Players can publish CitiNet posts",
+        "hint": "Allows players to post in the CitiNet social feed as their character."
+      },
+      "allowEbTransfers": {
+        "name": "In-chat Eurobucks (eb) transfers",
+        "hint": "Automatically deducts and credits Eurobucks on cyberpunk-red-core actor sheets."
+      },
+      "inWorldYear": {
+        "name": "In-world year on Agent OS",
+        "hint": "Displayed on the smartphone home HUD (defaults to 2077)."
+      },
+      "showTopBarButton": {
+        "name": "Show Agent button in top bar",
+        "hint": "Displays the quick launcher button with live unread counter in #ui-top."
+      },
+      "enableSounds": {
+        "name": "Cyberpunk synth sounds & holo-ringtone",
+        "hint": "Enables synthesized Holo-Call ringtone, CitiNet chimes, and EB transfer sounds."
+      },
+      "soundVolume": {
+        "name": "Agent sound volume",
+        "hint": "Volume level for the built-in Web Audio synthesizer."
+      },
+      "dockSide": {
+        "name": "Phone dock side",
+        "hint": "Which screen edge the compact vertical Agent attaches to.",
+        "right": "Right (next to Foundry sidebar)",
+        "left": "Left (next to scene controls)"
+      }
+    },
+    "apps": {
+      "chats": "Chats",
+      "citinet": "CitiNet",
+      "gigs": "Gigs",
+      "news": "N54",
+      "contacts": "Contacts",
+      "holocall": "Call",
+      "wallet": "Eddies",
+      "map3d": "3D Map",
+      "alerts": "Alerts",
+      "gmDeck": "GM Deck",
+      "skins": "Skins"
+    },
+    "home": {
+      "liveFeedTag": "N54 // CITINET WIRE",
+      "openNow": "Open",
+      "noAlerts": "Link clean // Blackwall nominal",
+      "homeHint": "Biometric · Home Screen"
+    },
+    "shell": {
+      "personaSwitch": "Switch Persona (GM)",
+      "personaLabel": "ACTING AS",
+      "dockToggle": "Flip phone dock side",
+      "soundToggle": "Toggle sound",
+      "dndToggle": "Do Not Disturb (DND)",
+      "dragHint": "Drag to move phone anywhere",
+      "close": "Minimize phone",
+      "back": "Back",
+      "gmMonitor": "GM All Chats"
+    },
+    "jammer": {
+      "headline": "⚠ SIGNAL JAMMED",
+      "defaultReason": "BLACKWALL INTERFERENCE // NETWORK JAMMER ACTIVE. COMMUNICATIONS OFFLINE.",
+      "blocked": "Signal jammed — transmissions and calls are blocked!"
+    },
+    "chats": {
+      "title": "Messages",
+      "tabAll": "All",
+      "tabDm": "Direct",
+      "tabGroups": "Groups",
+      "newChat": "+ New chat",
+      "empty": "No channels yet. Start a DM or create a group with NPCs and players.",
+      "noMessages": "Encrypted channel open. Transmit a message or drag & drop a Foundry document.",
+      "placeholder": "Message…",
+      "send": "Send",
+      "typing": "typing...",
+      "members": "Members",
+      "publicChannel": "Public",
+      "replyingTo": "Replying to",
+      "pin": "Pin",
+      "pinned": "Pinned",
+      "readBy": "Read by",
+      "searchMessages": "Search chat",
+      "searchPlaceholder": "Search messages...",
+      "stickers": "Night City Stickers",
+      "createPoll": "Create poll",
+      "burnToggle": "Self-destruct in 60s",
+      "burnActive": "Burn timer: 60s",
+      "burnedText": "[DATA PURGED // BURN]",
+      "attachImage": "Attach image",
+      "attachPin": "3D Map pin",
+      "sendEb": "Transfer eb",
+      "quickReplyAs": "Reply as:",
+      "showOnMap": "Show on 3D Map",
+      "openPost": "View CitiNet Post",
+      "ebTransferTitle": "EB TRANSFER",
+      "deleteChat": "Delete channel"
+    },
+    "citinet": {
+      "title": "CitiNet",
+      "tabSubs": "Following",
+      "tabAll": "Citywide",
+      "tabMe": "Profile",
+      "newPost": "+ Post",
+      "subscribe": "Follow",
+      "subscribed": "Following",
+      "followers": "followers",
+      "postsCount": "posts",
+      "emptySubs": "No posts from followed accounts yet. Follow fixers, ripperdocs, or players to get live push alerts!",
+      "emptyAll": "No posts yet.",
+      "commentPlaceholder": "Add a comment...",
+      "shareToChat": "Share",
+      "dmAuthor": "Direct Msg",
+      "callAuthor": "Holo-Call",
+      "clearFilter": "Clear filter"
+    },
+    "gigs": {
+      "title": "Gigs",
+      "newGig": "New Gig",
+      "empty": "No fixer contracts posted yet.",
+      "statusOpen": "OPEN",
+      "statusActive": "ACTIVE",
+      "statusDone": "COMPLETED",
+      "statusFailed": "FAILED",
+      "crew": "Crew",
+      "join": "Accept Gig",
+      "leave": "Joined",
+      "payout": "Pay Crew"
+    },
+    "gmDeck": {
+      "title": "GM DECK // NETWATCH",
+      "newDraft": "Draft",
+      "jammerTitle": "SIGNAL JAMMER // BLACKWALL",
+      "jammerDesc": "Instantly blocks outgoing messages and calls on player Agents.",
+      "jamAll": "Jam Entire Party",
+      "unjamAll": "Lift Global Jammer",
+      "livingCityTitle": "LIVING NIGHT CITY // RUMORS",
+      "anyDistrict": "Any Night City District",
+      "spawnPost": "NPC Post",
+      "spawnNews": "N54 Wire",
+      "breachTitle": "ANONYMOUS BREACH 0x4F9C",
+      "sendBreach": "Send Breached Transmission",
+      "draftsTitle": "SCRIPTED DRAFTS",
+      "noDrafts": "No saved drafts yet. Prep story triggers before session and fire in 1 click.",
+      "fireNow": "Fire Now"
+    },
+    "news": {
+      "title": "N54 News",
+      "newBulletin": "+ N54 Broadcast",
+      "breakingBadge": "BREAKING",
+      "cityBadge": "CITY",
+      "rumorBadge": "RUMOR",
+      "gigBadge": "GIG",
+      "empty": "No broadcasts yet. The GM can publish city bulletins or breaking alerts."
+    },
+    "contacts": {
+      "title": "Contacts",
+      "searchPlaceholder": "Search name, @handle, district...",
+      "newNpc": "+ New contact",
+      "playersSection": "PLAYERS & CREW",
+      "npcsSection": "NPCS & FIXERS",
+      "actorLinked": "Foundry Actor",
+      "customNpc": "NPC Contact",
+      "actAs": "Act as",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "wallet": {
+      "title": "Wallet",
+      "balanceLabel": "SHEET BALANCE",
+      "npcBudgetNote": "NPC Persona — GM can send from fixer/corp budget",
+      "quickTransfer": "Send Eurobucks",
+      "history": "RECENT TRANSFERS",
+      "emptyHistory": "No Agent transfers recorded yet."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "markAllRead": "Mark all read",
+      "empty": "No new alerts. Posts from followed NPCs, EB transfers, and N54 broadcasts appear here.",
+      "open": "Open",
+      "dismiss": "Dismiss",
+      "regionLabel": "Night City Agent Notifications"
+    },
+    "holocall": {
+      "incoming": "INCOMING HOLO-CALL",
+      "outgoing": "DIALING NEUROPORT...",
+      "connected": "HOLO-LINK ACTIVE",
+      "accept": "ACCEPT",
+      "decline": "DECLINE",
+      "hangup": "END CALL",
+      "callAll": "Ring entire party",
+      "selectTarget": "Select recipient",
+      "linePlaceholder": "Send line into holo-link...",
+      "testIncoming": "Test incoming call (ringtone)",
+      "muteRing": "Mute ringtone",
+      "allParty": "Entire Party // Night City"
+    },
+    "transferAnim": {
+      "title": "TRANSFER PROTOCOL // NC BANK",
+      "stageEncrypt": "ENCRYPTING CHANNEL & SIGNING HASH...",
+      "stageSync": "UPDATING BALANCE...",
+      "stageVerify": "CONFIRMING TRANSACTION...",
+      "done": "TRANSFER COMPLETE",
+      "failed": "TRANSFER REJECTED"
+    },
+    "modals": {
+      "cancel": "Cancel",
+      "save": "Save",
+      "create": "Create",
+      "publish": "Publish",
+      "newChatTitle": "NEW CHAT OR GROUP",
+      "modeDm": "Direct 1-on-1",
+      "modeGroup": "Group Channel",
+      "groupName": "Group Name",
+      "groupSubtitle": "Channel topic / subtitle",
+      "groupPublic": "Public channel (visible to everyone)",
+      "pickMembers": "Members",
+      "editMembersTitle": "GROUP MEMBERS",
+      "newPostTitle": "NEW CITINET POST",
+      "postTextPlaceholder": "What's happening in Night City? Use #hashtags...",
+      "imageUrlLabel": "Image (URL or FilePicker)",
+      "pickFile": "Browse",
+      "attachLocation": "Attach 3D Map Location",
+      "noLocation": "No location",
+      "newNewsTitle": "N54 / SCREAMSHEET BROADCAST",
+      "newsChannel": "Channel",
+      "newsPriority": "Priority",
+      "newsHeadline": "Headline",
+      "newsBody": "Bulletin body",
+      "breakingHint": "BREAKING priority flashes a red HUD broadcast banner to all players!",
+      "newGigTitle": "NEW FIXER CONTRACT",
+      "gigTitle": "Contract title",
+      "gigFixer": "Fixer / Sender",
+      "gigReward": "Reward (eb)",
+      "gigSplit": "Split reward evenly across crew (unchecked = full amount each)",
+      "gigBrief": "Briefing & terms",
+      "gigDropChat": "Drop card into chat",
+      "newPollTitle": "GROUP CHAT POLL",
+      "pollQuestion": "Question",
+      "pollOptions": "Options (one per line)",
+      "newDraftTitle": "GM SCRIPTED DRAFT",
+      "draftLabel": "Trigger label",
+      "draftKind": "Event type",
+      "breachAlias": "Breach handle",
+      "skinsTitle": "SKINS, WALLPAPER & SETTINGS",
+      "chooseTheme": "Agent Skin",
+      "phoneScale": "Phone Scale",
+      "customWallpaper": "Custom wallpaper (blank = skin default)",
+      "snapDock": "Snap to edge",
+      "transferTitle": "EUROBUCKS TRANSFER (EB)",
+      "recipient": "Recipient",
+      "amount": "Amount (eb)",
+      "reason": "Note / reason",
+      "unlimitedNpc": "Fixer / Corp budget (do not deduct balance)",
+      "transferBtn": "Send eb",
+      "pinPickerTitle": "NIGHT CITY 3D MAP PIN",
+      "pinSearchPlaceholder": "Search location or district...",
+      "npcEditorTitle": "NPC CONTACT PROFILE",
+      "npcName": "Name / Handle",
+      "npcHandle": "CitiNet Handle (@...)",
+      "npcRole": "Role / Profession",
+      "npcFaction": "Faction / Turf",
+      "npcDistrict": "Night City District",
+      "npcBio": "CitiNet Bio",
+      "npcDefaultSub": "Auto-subscribe new players by default",
+      "personaTitle": "SELECT ACTIVE PERSONA",
+      "holocallTitle": "Calls"
+    },
+    "map": {
+      "notActive": "Night City 3D Map module (cpr-night-city-map) is not enabled in this world."
+    },
+    "errors": {
+      "noActiveGm": "An active GM must be connected to sync Agent data.",
+      "insufficientFunds": "Not enough Eurobucks on character sheet!",
+      "invalidAmount": "Enter a valid amount greater than 0 eb.",
+      "permission": "Insufficient permissions for this action."
+    }
+  }
+}
