@@ -302,6 +302,18 @@ async function whisper(to, alias, f, summary, rolls) {
   requireThat(msg, "Не удалось отправить шёпот.");
 }
 
+const mapOnly = "Одежду можно купить только на карте Найт-Сити (Shift + M → Одежда).";
+
+function listingType(listing) {
+  if (listing.secondhand) return listing.goods?.type;
+  try {
+    return globalThis.foundry?.utils?.fromUuidSync?.(listing.uuid)?.type;
+  } catch {
+    // The GM resolves private documents before any payment.
+    return undefined;
+  }
+}
+
 export async function sendRequest(state, data, market = marketOf(state)) {
   const user = game.user;
   const city = market.channel === "nightnet";
@@ -423,6 +435,7 @@ export async function sendRequest(state, data, market = marketOf(state)) {
   meta.group = channels.includes(data.group) ? data.group : channels[0];
   requireThat(meta.name, "Введи заголовок.");
   if (kind === "buy") {
+    requireThat(listingType(listing) !== "clothing", mapOnly);
     if (!city) {
       const fixer = sellerFor(listing, marketContacts(state));
       requireThat(fixer, "Фиксер недоступен. ГМ может выбрать другого в разделе «Товары».");
@@ -462,6 +475,7 @@ export async function itemSource(uuid) {
   );
   const resolve = globalThis.foundry?.utils?.fromUuid ?? globalThis.fromUuid;
   const item = await resolve(uuid);
+  requireThat(item?.type !== "clothing", mapOnly);
   requireThat(
     item?.documentName === "Item" &&
       !item.parent &&
@@ -469,7 +483,6 @@ export async function itemSource(uuid) {
         "gear",
         "cyberware",
         "cyberdeck",
-        "clothing",
         "armor",
         "weapon",
         "ammo",
@@ -572,6 +585,7 @@ async function settle(world, market, data, save) {
   let req = verifyRequest(market, data);
   const source =
     !market.channel && req.offer.secondhand ? resaleUnit(req.offer) : await itemSource(req.offer.uuid);
+  requireThat(source.type !== "clothing", mapOnly);
   req = verifyRequest(market, data);
   const actor = checkSale(world, req, market);
   const fixer = market.channel ? null : sellerFor(req.offer, marketContacts(world));

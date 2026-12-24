@@ -289,7 +289,6 @@ function edit(kind, r) {
       "cyberware",
       "program",
       "itemUpgrade",
-      "clothing",
       "vehicle",
     ].includes(i.type),
   );

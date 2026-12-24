@@ -2,7 +2,7 @@
   "id": "cpr-agent-net",
   "title": "Night City Agent OS & CitiNet (Cyberpunk RED 2077)",
   "description": "Compact vertical Cyberpunk 2077 Agent smartphone & CitiNet social network for Foundry VTT v14. Features private DMs, player + NPC group chats, GM persona switching, CitiNet social feed with NPC subscriptions and live push notifications, N54/Screamsheet breaking broadcasts, Cyberpunk 2077 Holo-Calls, live eurobucks (eb) transfers synced with cyberpunk-red-core actor sheets, and direct 3D Night City Map location pins.",
-  "version": "2.17.0",
+  "version": "2.17.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14.361",
@@ -21,7 +21,7 @@
         "type": "system",
         "compatibility": {
           "minimum": "0.95.0",
-          "verified": "0.100.2"
+          "verified": "0.102.1"
         },
         "manifest": "https://github.com/Shmiglepuff/fvtt-cyberpunk-red-v14/releases/latest/download/system.json"
       }
@@ -32,7 +32,7 @@
         "type": "module",
         "compatibility": {
           "minimum": "3.0.0",
-          "verified": "4.2.2"
+          "verified": "4.17.1"
         },
         "manifest": "https://github.com/Shmiglepuff/cpr-night-city-map/releases/latest/download/module.json"
       }
@@ -60,5 +60,5 @@
   "license": "LICENSE",
   "url": "https://github.com/Shmiglepuff/cpr-agent-net",
   "manifest": "https://github.com/Shmiglepuff/cpr-agent-net/releases/latest/download/module.json",
-  "download": "https://github.com/Shmiglepuff/cpr-agent-net/releases/download/v2.17.0/cpr-agent-net.zip"
+  "download": "https://github.com/Shmiglepuff/cpr-agent-net/releases/download/v2.17.1/cpr-agent-net.zip"
 }
